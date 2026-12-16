@@ -891,7 +891,7 @@ HanulStudio 8대 글로벌 전용 채널
 <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1db954]/25 border border-[#1ed760]/60 text-emerald-200 text-xs sm:text-sm font-black tracking-wider uppercase mb-2.5">
 <span>🎵</span><span>OFFICIAL ARTIST CHANNELS (OAC) × SPOTIFY &amp; APPLE MUSIC HUB</span>
 </div>
-<h3 class="text-xl sm:text-2xl md:text-3xl font-black text-white">
+<h3 class="text-xl sm:text-2xl font-black text-white break-keep">
 🎧 8대 공식 아티스트(OAC) Spotify · Apple Music 스트리밍 허브
 </h3>
 <p class="text-sm sm:text-base text-slate-200/90 mt-1.5">
@@ -1642,23 +1642,28 @@ Dolby Atmos 3D 트랙 재생 시 <strong>00:00 센터 베드 → 00:03 좌우 13
 </section>
 
 <!-- 6. SCIENCE DETAIL MODAL -->
-<div id="science-modal" onclick="closeScienceModal()" class="hidden fixed inset-0 z-[200] flex items-center justify-center p-4 sm:p-6 md:p-10 bg-black/85 backdrop-blur-xl animate-fadeIn">
+<div id="science-modal" onclick="closeScienceModal()" class="hidden fixed inset-0 z-[200] flex items-center justify-center p-4 sm:p-6 md:p-10 bg-[#050508]/95">
 <div id="science-modal-box" onclick="event.stopPropagation()" class="relative w-full max-w-5xl rounded-3xl bg-[#0c0b11] border-[3px] p-6 sm:p-10 text-left shadow-2xl overflow-y-auto max-h-[90vh]"></div>
 </div>
 
 <!-- 7. PLAYLIST DOCENT & YOUTUBE PLAYER MODAL -->
-<div id="playlist-modal" onclick="closePlaylistModal()" class="hidden fixed inset-0 z-[200] flex items-center justify-center p-2 sm:p-4 md:p-6 bg-black/90 backdrop-blur-2xl animate-fadeIn">
+<div id="playlist-modal" onclick="closePlaylistModal()" class="hidden fixed inset-0 z-[200] flex items-center justify-center p-2 sm:p-4 md:p-6 bg-[#050508]/95">
 <div id="playlist-modal-box" onclick="event.stopPropagation()" class="embossed-box relative w-[96vw] max-w-[1560px] min-h-[82vh] max-h-[94vh] rounded-3xl text-left shadow-2xl overflow-hidden flex flex-col"></div>
 </div>
 
 <!-- 7.5 INSTANT VIDEO / SERIES CINEMA PLAYER MODAL -->
-<div id="video-player-modal" onclick="closeVideoPlayerModal()" class="hidden fixed inset-0 z-[220] flex items-center justify-center p-3 sm:p-6 bg-black/90 backdrop-blur-2xl animate-fadeIn">
+<div id="video-player-modal" onclick="closeVideoPlayerModal()" class="hidden fixed inset-0 z-[220] flex items-center justify-center p-3 sm:p-6 bg-[#050508]/95">
 <div id="video-player-modal-box" onclick="event.stopPropagation()" class="embossed-box relative w-full max-w-5xl rounded-3xl overflow-hidden border-2 border-amber-400/70 shadow-2xl"></div>
 </div>
 
 <!-- 7.6 APPLE MUSIC COMPLETE COLLECTION MODAL (8 OAC ARTISTS) -->
-<div id="apple-collection-modal" onclick="closeAppleCollectionModal()" class="hidden fixed inset-0 z-[230] flex items-center justify-center p-3 sm:p-6 bg-black/90 backdrop-blur-2xl animate-fadeIn">
-<div id="apple-collection-modal-box" onclick="event.stopPropagation()" class="embossed-box relative w-full max-w-4xl max-h-[90vh] rounded-3xl overflow-hidden border-2 border-[#ff4d67]/75 shadow-[0_0_50px_rgba(250,36,60,0.3)] flex flex-col"></div>
+<div id="apple-collection-modal" onclick="closeAppleCollectionModal()" class="hidden fixed inset-0 z-[230] flex items-center justify-center p-3 sm:p-6 bg-[#050508]/95">
+<div id="apple-collection-modal-box" onclick="event.stopPropagation()" class="relative w-full max-w-4xl max-h-[90vh] rounded-3xl overflow-hidden bg-[#0e0d16] border-2 border-[#ff4d67]/80 shadow-[0_25px_80px_rgba(0,0,0,0.95)] flex flex-col"></div>
+</div>
+
+<!-- 7.7 OWNER VISITOR ANALYTICS & CLICK-FLOW DASHBOARD MODAL (Ctrl+Shift+A or ?stats=1) -->
+<div id="analytics-modal" onclick="closeAnalyticsModal()" class="hidden fixed inset-0 z-[240] flex items-center justify-center p-3 sm:p-6 bg-[#050508]/95">
+<div id="analytics-modal-box" onclick="event.stopPropagation()" class="relative w-full max-w-5xl max-h-[92vh] rounded-3xl overflow-hidden bg-[#0e0d16] border-2 border-cyan-400/75 shadow-[0_25px_80px_rgba(0,0,0,0.95)] flex flex-col"></div>
 </div>
 
 <!-- 8. FOOTER & B2B DIRECT CONTACT -->
@@ -1674,7 +1679,7 @@ HANULSTUDIO<span class="text-amber-400">.com</span>
 </span>
 </div>
 
-<p class="text-sm sm:text-base md:text-lg text-slate-200 font-bold max-w-3xl mx-auto leading-relaxed">
+<p class="text-sm sm:text-base md:text-lg text-slate-200 font-bold max-w-4xl mx-auto leading-relaxed break-keep">
 공간 음향 솔루션, 호텔·스파·동물병원 앰비언스, 멘탈 웰니스 플랫폼 음원 공급 및 B2B 상업용 라이선싱 문의
 </p>
 
@@ -1708,8 +1713,9 @@ hanulsound@gmail.com
 </div>
 </div>
 
-<div class="pt-4 text-xs text-[#8c8476]">
-© 2026 HanulStudio. All rights reserved. 8 Official YouTube Channels · 24/7 Live Streams · 56 Master Playlists · Mastered in Fender Studio Pro 8.
+<div class="pt-4 text-xs text-[#8c8476] flex flex-wrap items-center justify-center gap-2">
+<span>© 2026 HanulStudio. All rights reserved. 8 Official YouTube Channels · 24/7 Live Streams · 56 Master Playlists · Mastered in Fender Studio Pro 8.</span>
+<button type="button" onclick="openAnalyticsModal()" title="관리자 방문자·이동경로 대시보드 (Ctrl+Shift+A)" class="px-2 py-0.5 rounded-md bg-white/[0.04] hover:bg-cyan-500/20 text-[#8c8476] hover:text-cyan-300 border border-white/10 transition-all text-[11px] font-mono">📊 Stats</button>
 </div>
 </div>
 </footer>
@@ -1745,6 +1751,14 @@ const SCIENCE_PROTOCOLS = _UNPACKED.sp;
 const TOP_16_LANGUAGES = _UNPACKED.lg;
 const INITIAL_FEED_ITEMS = _UNPACKED.fd;
 const SPOTIFY_MASTER_PLAYLIST_URL = "https://open.spotify.com/playlist/5KzvQrwB7DTlhXuwoGmTbK";
+
+// =========================================================================
+// [관리자 설정] Google Analytics 4 (GA4) 측정 ID 입력란
+// 전 세계 실제 방문자(국가 분포·이탈률·클릭 이동 경로)를 집계하려면
+// 아래 따옴표 안에 본인 GA4 ID (예: "G-AB12CD34EF")를 넣고 저장하세요.
+// =========================================================================
+const HANUL_GA4_ID = "";
+const HANUL_ANALYTICS_ENDPOINT = ""; // 선택: 자체 서버/Supabase/n8n Webhook URL
 
 let activeChannelId = CHANNEL_BLOCKS[0].id;
 let activeLiveChannelId = CHANNEL_BLOCKS[0].id;
@@ -1945,11 +1959,11 @@ renderLiveStation(true);
 function classifyVideoItem(title, link) {
 const t = String(title || '');
 const l = String(link || '');
-if (/\[24\/7\s*LIVE\]|\bLIVE\b|실시간|라이브/i.test(t) && !/아카이브/i.test(t)) {
-return 'live';
-}
 if (/#shorts/i.test(t) || l.includes('/shorts/')) {
 return 'shorts';
+}
+if (/\[24\/7\s*LIVE\]|\bLIVE\b|실시간|라이브/i.test(t) && !/아카이브/i.test(t)) {
+return 'live';
 }
 return 'vod';
 }
@@ -2081,6 +2095,7 @@ const map = new Map();
 // Keep newest fetched items first, then fallback to existing/seed items
 fetchedList.concat(uploadItems).forEach(item => {
 if (!item || !item.videoId) return;
+item.kind = classifyVideoItem(item.title, item.url);
 if (!map.has(item.videoId)) {
 map.set(item.videoId, item);
 }
@@ -2448,11 +2463,13 @@ ${rows}
 </div>
 `;
 modal.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
 }
 
 function closeAppleCollectionModal() {
 const modal = document.getElementById('apple-collection-modal');
 if (modal) modal.classList.add('hidden');
+document.body.style.overflow = '';
 }
 
 // =========================================================================
@@ -2731,7 +2748,7 @@ const cards = chUploads.map(v => `
 <img src="${v.thumbnail}" alt="${escapeHtml(v.title)}" class="w-24 aspect-[16/9] object-cover rounded-lg flex-shrink-0 border border-white/15" />
 <div class="min-w-0 flex-1">
 <div class="flex items-center gap-1.5 mb-0.5">
-<span class="text-[10px] font-black px-2 py-0.5 rounded ${v.kind === 'live' ? 'bg-red-600 text-white' : 'bg-emerald-500 text-black'}">${v.kind === 'live' ? '● LIVE' : 'NEW'}</span>
+<span class="text-[10px] font-black px-2 py-0.5 rounded ${v.kind === 'live' ? 'bg-red-600 text-white' : v.kind === 'shorts' ? 'bg-purple-600 text-white' : 'bg-emerald-500 text-black'}">${v.kind === 'live' ? '● LIVE' : v.kind === 'shorts' ? 'SHORTS' : 'NEW'}</span>
 <span class="text-[11px] text-white/55 font-mono">${formatRelativeDate(v.published)}</span>
 </div>
 <p class="text-xs font-bold text-white truncate">${escapeHtml(v.title)}</p>
@@ -3026,7 +3043,7 @@ ${sp.num}
 ${escapeHtml(sp.tag)}
 </span>
 </div>
-<h3 class="text-lg sm:text-xl font-black text-white group-hover:text-amber-300 transition-colors leading-snug mb-2">${escapeHtml(sp.title)}</h3>
+<h3 class="text-lg sm:text-xl font-black text-white group-hover:text-amber-300 transition-colors leading-snug mb-2 break-keep">${escapeHtml(sp.title)}</h3>
 <p class="text-xs sm:text-sm font-bold mb-3" style="color: ${sp.color};">${escapeHtml(sp.subtitle)}</p>
 <p class="text-xs sm:text-sm text-[#eae5dc] leading-relaxed mb-5">${escapeHtml(sp.summary)}</p>
 </div>
@@ -3575,10 +3592,491 @@ PRISTINE_PRODUCTION_HTML = '<!DOCTYPE html>\n' + snap.outerHTML;
 } catch (e) {}
 })();
 
+// =========================================================================
+// 10. VISITOR TELEMETRY, COUNTRY DISTRIBUTION, BOUNCE & CLICK-FLOW TRACKER
+// =========================================================================
+const HANUL_STATS_KEY = 'hanul_visitor_telemetry_v1';
+const _sessionStartMs = Date.now();
+const _sessionId = 'S' + _sessionStartMs.toString(36) + Math.random().toString(36).slice(2, 6);
+let _sessionClicks = 0;
+let _sessionSavedExit = false;
+
+function inferVisitorCountry() {
+try {
+const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '').trim();
+const lang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+const tzMap = {
+'Asia/Seoul': '🇰🇷 대한민국 (KR)',
+'Asia/Tokyo': '🇯🇵 일본 (JP)',
+'Asia/Taipei': '🇹🇼 대만 (TW)',
+'Asia/Hong_Kong': '🇭🇰 홍콩 (HK)',
+'Asia/Shanghai': '🇨🇳 중국 (CN)',
+'Asia/Singapore': '🇸🇬 싱가포르 (SG)',
+'Asia/Ho_Chi_Minh': '🇻🇳 베트남 (VN)',
+'Asia/Bangkok': '🇹🇭 태국 (TH)',
+'Asia/Jakarta': '🇮🇩 인도네시아 (ID)',
+'Asia/Kolkata': '🇮🇳 인도 (IN)',
+'Asia/Calcutta': '🇮🇳 인도 (IN)',
+'Asia/Dubai': '🇦🇪 UAE (AE)',
+'Asia/Riyadh': '🇸🇦 사우디 (SA)',
+'Europe/London': '🇬🇧 영국 (GB)',
+'Europe/Berlin': '🇩🇪 독일 (DE)',
+'Europe/Paris': '🇫🇷 프랑스 (FR)',
+'Europe/Madrid': '🇪🇸 스페인 (ES)',
+'Europe/Rome': '🇮🇹 이탈리아 (IT)',
+'Europe/Moscow': '🇷🇺 러시아 (RU)',
+'Europe/Istanbul': '🇹🇷 튀르키예 (TR)',
+'America/New_York': '🇺🇸 미국 동부 (US)',
+'America/Chicago': '🇺🇸 미국 중부 (US)',
+'America/Denver': '🇺🇸 미국 산악 (US)',
+'America/Los_Angeles': '🇺🇸 미국 서부 (US)',
+'America/Toronto': '🇨🇦 캐나다 (CA)',
+'America/Vancouver': '🇨🇦 캐나다 (CA)',
+'America/Sao_Paulo': '🇧🇷 브라질 (BR)',
+'America/Mexico_City': '🇲🇽 멕시코 (MX)',
+'Australia/Sydney': '🇦🇺 호주 (AU)',
+'Australia/Melbourne': '🇦🇺 호주 (AU)'
+};
+if (tzMap[tz]) return tzMap[tz];
+if (tz.startsWith('America/')) return '🇺🇸 미주권 (' + tz.split('/')[1] + ')';
+if (tz.startsWith('Europe/')) return '🇪🇺 유럽권 (' + tz.split('/')[1] + ')';
+if (tz.startsWith('Asia/')) return '🌏 아시아권 (' + tz.split('/')[1] + ')';
+if (lang.startsWith('ko')) return '🇰🇷 대한민국 (KR)';
+if (lang.startsWith('ja')) return '🇯🇵 일본 (JP)';
+if (lang.startsWith('en-us')) return '🇺🇸 미국 (US)';
+if (lang.startsWith('en-gb')) return '🇬🇧 영국 (GB)';
+if (lang.startsWith('zh-tw')) return '🇹🇼 대만 (TW)';
+if (lang.startsWith('zh')) return '🇨🇳 중국 (CN)';
+if (lang.startsWith('es')) return '🇪🇸 스페인어권 (ES)';
+if (lang.startsWith('de')) return '🇩🇪 독일 (DE)';
+if (lang.startsWith('fr')) return '🇫🇷 프랑스 (FR)';
+return '🌐 기타 (' + (tz || lang || 'Unknown') + ')';
+} catch (e) {
+return '🌐 기타 (Unknown)';
+}
+}
+
+function getTrafficSourceLabel() {
+try {
+const ref = document.referrer || '';
+if (!ref) return '직접 유입 (Direct / 즐겨찾기)';
+const host = new URL(ref).hostname.replace(/^www\./, '');
+if (host.includes('youtube.com') || host.includes('youtu.be')) return 'YouTube 유입 (' + host + ')';
+if (host.includes('google.')) return 'Google 검색 (' + host + ')';
+if (host.includes('naver.com')) return 'Naver 유입 (' + host + ')';
+if (host.includes('spotify.com')) return 'Spotify 유입';
+if (host.includes('apple.com')) return 'Apple Music 유입';
+if (host.includes('instagram.com') || host.includes('t.co') || host.includes('x.com') || host.includes('tiktok.com')) return 'SNS 유입 (' + host + ')';
+return '외부 링크 (' + host + ')';
+} catch (e) {
+return '직접 유입 (Direct)';
+}
+}
+
+function loadLocalStats() {
+try {
+const raw = localStorage.getItem(HANUL_STATS_KEY);
+if (raw) {
+const parsed = JSON.parse(raw);
+if (parsed && typeof parsed === 'object') return parsed;
+}
+} catch (e) {}
+return { sessions: [], events: [] };
+}
+
+function saveLocalStats(st) {
+try {
+st.sessions = (st.sessions || []).slice(-120);
+st.events = (st.events || []).slice(-200);
+localStorage.setItem(HANUL_STATS_KEY, JSON.stringify(st));
+} catch (e) {}
+}
+
+function initGA4IfConfigured() {
+const id = (HANUL_GA4_ID || '').trim();
+if (!id || !/^G-[A-Z0-9]+$/i.test(id)) return;
+if (window.__hanulGa4Loaded) return;
+window.__hanulGa4Loaded = true;
+const sc = document.createElement('script');
+sc.async = true;
+sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+document.head.appendChild(sc);
+window.dataLayer = window.dataLayer || [];
+window.gtag = function() { window.dataLayer.push(arguments); };
+window.gtag('js', new Date());
+window.gtag('config', id, {
+send_page_view: true,
+page_title: document.title,
+custom_map: { dimension1: 'visitor_country_tz', dimension2: 'dest_category' }
+});
+}
+
+function sendAnalyticsBeacon(payload) {
+const ep = (HANUL_ANALYTICS_ENDPOINT || '').trim();
+if (!ep) return;
+try {
+const blob = new Blob([JSON.stringify(payload)], { type: 'application/json' });
+if (navigator.sendBeacon) {
+navigator.sendBeacon(ep, blob);
+} else {
+fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload), keepalive: true }).catch(() => {});
+}
+} catch (e) {}
+}
+
+function trackHanulEvent(category, label, url) {
+_sessionClicks += 1;
+const staySec = Math.max(0, Math.round((Date.now() - _sessionStartMs) / 1000));
+const country = inferVisitorCountry();
+const ev = {
+ts: new Date().toISOString(),
+sid: _sessionId,
+country,
+category: String(category || 'interaction'),
+label: String(label || '').slice(0, 80),
+url: String(url || '').slice(0, 140),
+staySec
+};
+const st = loadLocalStats();
+st.events.push(ev);
+const curSess = st.sessions.find(s => s.sid === _sessionId);
+if (curSess) {
+curSess.clicks = _sessionClicks;
+curSess.staySec = staySec;
+curSess.bounced = false;
+curSess.lastDest = ev.category + ' · ' + ev.label;
+}
+saveLocalStats(st);
+
+if (typeof window.gtag === 'function') {
+window.gtag('event', 'hanul_navigation', {
+event_category: ev.category,
+event_label: ev.label,
+dest_url: ev.url,
+stay_seconds: staySec,
+visitor_country_tz: country
+});
+}
+sendAnalyticsBeacon({ type: 'event', ...ev });
+}
+
+function initHanulVisitorTracker() {
+initGA4IfConfigured();
+const country = inferVisitorCountry();
+const source = getTrafficSourceLabel();
+const device = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent || '') ? '📱 모바일' : '💻 PC';
+const st = loadLocalStats();
+st.sessions.push({
+sid: _sessionId,
+ts: new Date().toISOString(),
+country,
+source,
+device,
+staySec: 0,
+clicks: 0,
+bounced: true,
+lastDest: '이탈 전 활동 없음'
+});
+saveLocalStats(st);
+sendAnalyticsBeacon({ type: 'session_start', sid: _sessionId, ts: new Date().toISOString(), country, source, device });
+
+// Engagement milestones (detecting non-bounce real listeners)
+setTimeout(() => {
+const s = loadLocalStats();
+const cur = s.sessions.find(x => x.sid === _sessionId);
+if (cur) {
+cur.staySec = Math.max(cur.staySec, 15);
+cur.bounced = false;
+saveLocalStats(s);
+}
+if (typeof window.gtag === 'function') {
+window.gtag('event', 'engaged_15s', { visitor_country_tz: country, device_type: device });
+}
+}, 15000);
+
+setTimeout(() => {
+const s = loadLocalStats();
+const cur = s.sessions.find(x => x.sid === _sessionId);
+if (cur) {
+cur.staySec = Math.max(cur.staySec, 60);
+cur.bounced = false;
+saveLocalStats(s);
+}
+if (typeof window.gtag === 'function') {
+window.gtag('event', 'engaged_60s', { visitor_country_tz: country, device_type: device });
+}
+}, 60000);
+
+// Global delegated click tracker for all outbound & internal destinations
+document.addEventListener('click', (e) => {
+const target = e.target && e.target.closest ? e.target.closest('a, button') : null;
+if (!target) return;
+if (target.closest('#analytics-modal')) return;
+const href = target.getAttribute('href') || '';
+const onclickAttr = target.getAttribute('onclick') || '';
+const txt = (target.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 45);
+
+if (href.includes('open.spotify.com')) {
+trackHanulEvent('🎧 Spotify 이동', txt || 'Spotify', href);
+} else if (href.includes('music.apple.com') || onclickAttr.includes('openAppleCollectionModal')) {
+trackHanulEvent('🍎 Apple Music 이동', txt || 'Apple Music', href || '#apple-collection');
+} else if (href.includes('youtube.com') && href.includes('/live')) {
+trackHanulEvent('🔴 YouTube LIVE 직행', txt || 'YouTube Live', href);
+} else if (href.includes('youtube.com') && href.includes('list=')) {
+trackHanulEvent('🎵 YouTube 재생목록', txt || 'Playlist', href);
+} else if (href.includes('youtube.com')) {
+trackHanulEvent('▶ YouTube 채널/영상', txt || 'YouTube', href);
+} else if (onclickAttr.includes('playChannelLive') || onclickAttr.includes('selectLiveChannel')) {
+trackHanulEvent('🔴 사이트 내 LIVE 재생', txt || 'Live Switcher', '#live-station');
+} else if (onclickAttr.includes('selectChannel')) {
+trackHanulEvent('📂 채널 카드 탐색', txt || 'Channel Card', '#channels-section');
+} else if (onclickAttr.includes('openVideoPlayerModal')) {
+trackHanulEvent('⚡ 신규 업로드 재생', txt || 'Latest Upload', '#latest-uploads');
+} else if (onclickAttr.includes("switchMainView('spatial4')")) {
+trackHanulEvent('🎧 4계층 공간음향 체험', txt || 'Spatial4', '#spatial4');
+} else if (onclickAttr.includes("switchMainView('b2b')")) {
+trackHanulEvent('💼 B2B 전자계약 센터', txt || 'B2B', '#b2b');
+} else if (onclickAttr.includes("switchMainView('brainwave')")) {
+trackHanulEvent('🧠 뇌파/Fender 센터', txt || 'Brainwave', '#brainwave');
+} else if (onclickAttr.includes('handleCopyEmail') || onclickAttr.includes('sendB2BContractEmail')) {
+trackHanulEvent('✉️ B2B 문의/복사', txt || 'B2B Contact', 'mailto:hanulsound@gmail.com');
+}
+}, true);
+
+// Record stay time & bounce verdict on page exit / tab hide
+function finalizeSessionOnExit() {
+if (_sessionSavedExit) return;
+const staySec = Math.max(1, Math.round((Date.now() - _sessionStartMs) / 1000));
+const isQuickBounce = (staySec < 10 && _sessionClicks === 0);
+const st = loadLocalStats();
+const cur = st.sessions.find(x => x.sid === _sessionId);
+if (cur) {
+cur.staySec = staySec;
+cur.clicks = _sessionClicks;
+cur.bounced = isQuickBounce;
+saveLocalStats(st);
+}
+if (typeof window.gtag === 'function') {
+window.gtag('event', isQuickBounce ? 'quick_bounce_exit' : 'engaged_exit', {
+stay_seconds: staySec,
+click_count: _sessionClicks,
+visitor_country_tz: country
+});
+}
+sendAnalyticsBeacon({ type: 'session_exit', sid: _sessionId, staySec, clicks: _sessionClicks, bounced: isQuickBounce, country });
+_sessionSavedExit = true;
+}
+window.addEventListener('pagehide', finalizeSessionOnExit);
+document.addEventListener('visibilitychange', () => {
+if (document.visibilityState === 'hidden') finalizeSessionOnExit();
+});
+}
+
+function openAnalyticsModal() {
+const modal = document.getElementById('analytics-modal');
+const box = document.getElementById('analytics-modal-box');
+if (!modal || !box) return;
+
+// Refresh current session stay time before rendering
+const st = loadLocalStats();
+const curStay = Math.max(1, Math.round((Date.now() - _sessionStartMs) / 1000));
+const curSess = st.sessions.find(s => s.sid === _sessionId);
+if (curSess) {
+curSess.staySec = curStay;
+curSess.clicks = _sessionClicks;
+curSess.bounced = (curStay < 10 && _sessionClicks === 0);
+saveLocalStats(st);
+}
+
+const sessions = st.sessions || [];
+const events = st.events || [];
+const totalSessions = sessions.length;
+const bounceCount = sessions.filter(s => s.bounced).length;
+const bounceRate = totalSessions ? Math.round((bounceCount / totalSessions) * 100) : 0;
+const avgStay = totalSessions ? Math.round(sessions.reduce((acc, s) => acc + (s.staySec || 0), 0) / totalSessions) : 0;
+const totalClicks = events.length;
+
+// Country distribution aggregation
+const countryCounts = {};
+sessions.forEach(s => {
+const k = s.country || '🌐 기타';
+countryCounts[k] = (countryCounts[k] || 0) + 1;
+});
+const countryList = Object.entries(countryCounts).sort((a, b) => b[1] - a[1]);
+
+// Destination click-flow aggregation
+const destCounts = {};
+events.forEach(ev => {
+const k = ev.category || '기타 이동';
+destCounts[k] = (destCounts[k] || 0) + 1;
+});
+const destList = Object.entries(destCounts).sort((a, b) => b[1] - a[1]);
+
+const gaConnected = Boolean((HANUL_GA4_ID || '').trim() && /^G-[A-Z0-9]+$/i.test(HANUL_GA4_ID.trim()));
+
+const countryBars = countryList.length ? countryList.map(([name, cnt]) => {
+const pct = Math.round((cnt / totalSessions) * 100);
+return `
+<div class="space-y-1">
+<div class="flex items-center justify-between text-xs sm:text-sm">
+<span class="font-bold text-white">${escapeHtml(name)}</span>
+<span class="font-mono text-cyan-300 font-black">${cnt}회 (${pct}%)</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-white/10 overflow-hidden">
+<div class="h-full rounded-full bg-gradient-to-r from-cyan-400 to-amber-400" style="width:${pct}%"></div>
+</div>
+</div>`;
+}).join('') : '<p class="text-xs text-white/60">수집된 국가 데이터가 아직 없습니다.</p>';
+
+const destBars = destList.length ? destList.map(([name, cnt]) => {
+const pct = Math.round((cnt / Math.max(1, totalClicks)) * 100);
+return `
+<div class="space-y-1">
+<div class="flex items-center justify-between text-xs sm:text-sm">
+<span class="font-bold text-white">${escapeHtml(name)}</span>
+<span class="font-mono text-emerald-300 font-black">${cnt}클릭 (${pct}%)</span>
+</div>
+<div class="w-full h-2.5 rounded-full bg-white/10 overflow-hidden">
+<div class="h-full rounded-full bg-gradient-to-r from-emerald-400 to-rose-400" style="width:${pct}%"></div>
+</div>
+</div>`;
+}).join('') : '<p class="text-xs text-white/60">아직 기록된 이동 클릭이 없습니다. 라이브·Spotify·Apple Music 버튼을 눌러 테스트해 보세요.</p>';
+
+const recentRows = sessions.slice(-15).reverse().map(s => `
+<tr class="border-b border-white/10 text-xs">
+<td class="py-2 pr-2 font-mono text-white/70 whitespace-nowrap">${escapeHtml((s.ts || '').slice(5, 16).replace('T', ' '))}</td>
+<td class="py-2 pr-2 font-bold text-white whitespace-nowrap">${escapeHtml(s.country || '-')}</td>
+<td class="py-2 pr-2 text-white/80 whitespace-nowrap">${escapeHtml(s.device || '-')}</td>
+<td class="py-2 pr-2 font-mono ${s.bounced ? 'text-rose-400 font-black' : 'text-emerald-300 font-black'} whitespace-nowrap">${s.bounced ? '⚡ 즉시이탈' : '✅ 체류 ' + (s.staySec || 0) + '초'}</td>
+<td class="py-2 text-amber-200 truncate max-w-[260px]">${escapeHtml(s.lastDest || '-')}</td>
+</tr>`).join('');
+
+box.innerHTML = `
+<div class="bg-[#141322] border-b border-white/15 px-5 sm:px-7 py-5 flex items-center justify-between gap-3">
+<div>
+<div class="flex flex-wrap items-center gap-2 mb-1.5">
+<span class="px-3 py-0.5 rounded-full text-xs font-black ${gaConnected ? 'bg-emerald-500/25 text-emerald-200 border border-emerald-400/60' : 'bg-amber-500/20 text-amber-200 border border-amber-400/60'}">
+${gaConnected ? '● GA4 글로벌 실시간 연동 활성 (' + escapeHtml(HANUL_GA4_ID) + ')' : '● 내 브라우저 진단 모드 (전 세계 집계는 GA4 ID 1줄 입력)'}
+</span>
+</div>
+<h3 class="text-xl sm:text-2xl font-black text-white">📊 HanulStudio 방문자 · 국가 분포 · 이탈 및 이동경로 분석</h3>
+</div>
+<button type="button" onclick="closeAnalyticsModal()" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white font-black text-lg flex-shrink-0">✕</button>
+</div>
+
+<div class="p-4 sm:p-6 overflow-y-auto space-y-6 flex-1">
+${!gaConnected ? `
+<div class="p-4 rounded-2xl bg-amber-500/15 border border-amber-400/50 text-xs sm:text-sm text-amber-100 leading-relaxed break-keep">
+💡 <strong>안내:</strong> 아래 수치는 현재 이 PC 브라우저에 기록된 테스트 로그입니다. <strong>전 세계 모든 방문자의 국가별 분포·이탈률·YouTube/Spotify/Apple Music 클릭 수</strong>를 실시간으로 보시려면 <code class="px-1.5 py-0.5 rounded bg-black/50 text-amber-300">index.html</code> 안의 <code class="px-1.5 py-0.5 rounded bg-black/50 text-cyan-300">HANUL_GA4_ID = ""</code>에 무료 Google Analytics 4 측정 ID(<code class="text-emerald-300">G-XXXXXXXXXX</code>)만 넣어주시면 모든 이벤트가 자동 전송됩니다.
+</div>` : ''}
+
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+<div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+<span class="text-xs text-white/65 font-bold">누적 방문 세션</span>
+<p class="text-2xl sm:text-3xl font-black text-white font-mono mt-1">${totalSessions}</p>
+</div>
+<div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+<span class="text-xs text-white/65 font-bold">즉시 이탈률 (&lt;10초·무클릭)</span>
+<p class="text-2xl sm:text-3xl font-black ${bounceRate > 50 ? 'text-rose-400' : 'text-emerald-300'} font-mono mt-1">${bounceRate}%</p>
+</div>
+<div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+<span class="text-xs text-white/65 font-bold">평균 체류 시간</span>
+<p class="text-2xl sm:text-3xl font-black text-cyan-300 font-mono mt-1">${avgStay}초</p>
+</div>
+<div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10">
+<span class="text-xs text-white/65 font-bold">목적지 이동 클릭</span>
+<p class="text-2xl sm:text-3xl font-black text-amber-300 font-mono mt-1">${totalClicks}</p>
+</div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+<div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10 space-y-3">
+<h4 class="text-sm sm:text-base font-black text-cyan-300">🌍 나라별 대략적 분포도</h4>
+${countryBars}
+</div>
+<div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10 space-y-3">
+<h4 class="text-sm sm:text-base font-black text-emerald-300">🧭 방문자 이동 경로 (어디로 타고 들어가는지)</h4>
+${destBars}
+</div>
+</div>
+
+<div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10">
+<h4 class="text-sm sm:text-base font-black text-amber-300 mb-3">📝 최근 방문 · 이탈 · 최종 이동 기록 (최근 15건)</h4>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-white/15 text-[11px] text-white/60 uppercase">
+<th class="pb-2 pr-2">시각 (UTC)</th>
+<th class="pb-2 pr-2">추정 국가</th>
+<th class="pb-2 pr-2">기기</th>
+<th class="pb-2 pr-2">이탈/체류</th>
+<th class="pb-2">타고 들어간 곳</th>
+</tr>
+</thead>
+<tbody>${recentRows || '<tr><td colspan="5" class="py-4 text-xs text-white/50">기록 없음</td></tr>'}</tbody>
+</table>
+</div>
+</div>
+</div>
+
+<div class="px-5 sm:px-7 py-4 bg-[#0d0c14] border-t border-white/15 flex flex-wrap items-center justify-between gap-3">
+<div class="flex flex-wrap items-center gap-2">
+<button type="button" onclick="exportAnalyticsCsv()" class="embossed-gold-action px-4 py-2 rounded-xl text-xs font-black">📥 기록 CSV 다운로드</button>
+<button type="button" onclick="resetAnalyticsStats()" class="embossed-action-btn px-4 py-2 rounded-xl text-xs font-bold text-rose-300">🗑️ 로컬 테스트 기록 초기화</button>
+</div>
+<button type="button" onclick="closeAnalyticsModal()" class="embossed-action-btn px-5 py-2 rounded-xl text-xs font-bold text-white">닫기</button>
+</div>
+`;
+
+modal.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
+}
+
+function closeAnalyticsModal() {
+const modal = document.getElementById('analytics-modal');
+if (modal) modal.classList.add('hidden');
+document.body.style.overflow = '';
+}
+
+function resetAnalyticsStats() {
+try { localStorage.removeItem(HANUL_STATS_KEY); } catch (e) {}
+openAnalyticsModal();
+}
+
+function exportAnalyticsCsv() {
+const st = loadLocalStats();
+const lines = ['timestamp,session_id,country,category,label,url,stay_sec'];
+(st.events || []).forEach(ev => {
+const row = [ev.ts, ev.sid, ev.country, ev.category, ev.label, ev.url, ev.staySec]
+.map(v => '"' + String(v || '').replace(/"/g, '""') + '"').join(',');
+lines.push(row);
+});
+const blob = new Blob(['\uFEFF' + lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+const url = URL.createObjectURL(blob);
+const a = document.createElement('a');
+a.href = url;
+a.download = 'hanulstudio_visitor_log.csv';
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+window.addEventListener('keydown', (e) => {
+if (e.ctrlKey && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
+e.preventDefault();
+openAnalyticsModal();
+}
+});
+
 window.addEventListener('click', () => closeAllLangMenus());
 initHanulStudioApp();
 applySpatialTierParams();
 updateB2BContractPreview();
+initHanulVisitorTracker();
+if (/[?&]stats=1/i.test(window.location.search || '')) {
+setTimeout(() => openAnalyticsModal(), 400);
+}
 </script>
 </body>
 </html>
